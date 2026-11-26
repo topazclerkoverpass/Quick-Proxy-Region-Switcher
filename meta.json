@@ -1,0 +1,23 @@
+{
+  "repo": "quick-proxy-region-switcher",
+  "product": "Quick Proxy Region Switcher",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "quick-proxy-region",
+    "quick-proxy",
+    "proxy-client",
+    "how-to-install-quick-proxy",
+    "how-to-setup-quick-proxy",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "quick-region"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Quick Proxy Region Switcher"
+}
